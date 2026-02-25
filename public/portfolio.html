@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - GriyaPay Finance</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🏠</span>
+        <span>GriyaPay <span>Finance</span></span>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html" class="btn-nav-login">Login</a></li>
+        <li><a href="register.html" class="btn-nav-register">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Portfolio Kami</h1>
+      <p>Rekam jejak proyek KPR sukses yang telah kami fasilitasi bersama klien setia kami</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Portfolio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;">
+        <div class="card">
+          <div style="font-size:2.5rem;font-weight:700;color:var(--accent);">1.200+</div>
+          <p style="color:var(--text-light);font-size:0.9rem;margin-top:0.3rem;">KPR Disetujui</p>
+        </div>
+        <div class="card">
+          <div style="font-size:2.5rem;font-weight:700;color:var(--accent);">Rp 2T+</div>
+          <p style="color:var(--text-light);font-size:0.9rem;margin-top:0.3rem;">Total Nilai KPR</p>
+        </div>
+        <div class="card">
+          <div style="font-size:2.5rem;font-weight:700;color:var(--accent);">98%</div>
+          <p style="color:var(--text-light);font-size:0.9rem;margin-top:0.3rem;">Tingkat Persetujuan</p>
+        </div>
+        <div class="card">
+          <div style="font-size:2.5rem;font-weight:700;color:var(--accent);">20+</div>
+          <p style="color:var(--text-light);font-size:0.9rem;margin-top:0.3rem;">Bank Mitra</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO GRID ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proyek Terbaru</span>
+        <h2>Kisah Sukses Klien Kami</h2>
+        <p>Setiap proyek adalah cerita keberhasilan yang kami banggakan bersama klien kami.</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            🏡
+            <span class="portfolio-badge">Selesai</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Rumah Tapak, BSD City</h3>
+            <p>KPR rumah tapak 3 kamar tidur di kawasan BSD City, Tangerang Selatan. Proses disetujui dalam 14 hari kerja.</p>
+            <div class="portfolio-meta">
+              <span>🏦 Bank Mandiri</span>
+              <span>📅 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background:linear-gradient(135deg,#1a3c5e,#2563ae);">
+            🏢
+            <span class="portfolio-badge">Selesai</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Apartemen, Pondok Indah</h3>
+            <p>KPR apartemen studio di kawasan premium Pondok Indah, Jakarta Selatan dengan tenor 20 tahun.</p>
+            <div class="portfolio-meta">
+              <span>🏦 Bank BCA</span>
+              <span>📅 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background:linear-gradient(135deg,#0d4f3c,#1a7a5e);">
+            🏘️
+            <span class="portfolio-badge">Selesai</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Perumahan, Depok</h3>
+            <p>Fasilitasi KPR kolektif 12 unit rumah subsidi di perumahan baru di Depok, Jawa Barat.</p>
+            <div class="portfolio-meta">
+              <span>🏦 BTN</span>
+              <span>📅 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background:linear-gradient(135deg,#5e1b1b,#8a2c2c);">
+            🏠
+            <span class="portfolio-badge">Selesai</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Rumah Mewah, Kelapa Gading</h3>
+            <p>KPR properti premium senilai Rp 4,5 M di kawasan Kelapa Gading, Jakarta Utara.</p>
+            <div class="portfolio-meta">
+              <span>🏦 Bank BNI</span>
+              <span>📅 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background:linear-gradient(135deg,#4a1b5e,#7233a0);">
+            🏗️
+            <span class="portfolio-badge">Selesai</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Ruko, Bekasi Barat</h3>
+            <p>KPR ruko dua lantai untuk keperluan usaha dan tempat tinggal di Bekasi Barat.</p>
+            <div class="portfolio-meta">
+              <span>🏦 CIMB Niaga</span>
+              <span>📅 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img" style="background:linear-gradient(135deg,#5e3d1b,#8a5e2c);">
+            🌇
+            <span class="portfolio-badge">Selesai</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Refinancing, Jakarta Timur</h3>
+            <p>Berhasil memindahkan KPR klien ke bank dengan bunga lebih rendah, menghemat cicilan Rp 800rb/bulan.</p>
+            <div class="portfolio-meta">
+              <span>🏦 Bank BRI</span>
+              <span>📅 2023</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimoni</span>
+        <h2>Kata Klien Kami</h2>
+        <p>Kepuasan klien adalah prioritas utama kami dalam setiap langkah pelayanan.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div style="font-size:1.5rem;margin-bottom:0.8rem;">⭐⭐⭐⭐⭐</div>
+          <p style="color:var(--text-light);font-size:0.93rem;font-style:italic;margin-bottom:1.2rem;">"GriyaPay sangat membantu proses KPR saya. Dari dokumen sampai pencairan hanya 3 minggu! Konsultannya ramah dan profesional."</p>
+          <div style="display:flex;align-items:center;gap:0.8rem;">
+            <div style="width:40px;height:40px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">👤</div>
+            <div>
+              <p style="font-weight:600;color:var(--primary);font-size:0.9rem;">Budi Santoso</p>
+              <p style="font-size:0.8rem;color:var(--text-light);">Klien KPR BSD City</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="font-size:1.5rem;margin-bottom:0.8rem;">⭐⭐⭐⭐⭐</div>
+          <p style="color:var(--text-light);font-size:0.93rem;font-style:italic;margin-bottom:1.2rem;">"Awalnya saya bingung dengan proses KPR. Tapi tim GriyaPay menjelaskan semua dengan sabar dan jelas. Highly recommended!"</p>
+          <div style="display:flex;align-items:center;gap:0.8rem;">
+            <div style="width:40px;height:40px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">👤</div>
+            <div>
+              <p style="font-weight:600;color:var(--primary);font-size:0.9rem;">Sari Dewi</p>
+              <p style="font-size:0.8rem;color:var(--text-light);">Klien KPR Apartemen</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="font-size:1.5rem;margin-bottom:0.8rem;">⭐⭐⭐⭐⭐</div>
+          <p style="color:var(--text-light);font-size:0.93rem;font-style:italic;margin-bottom:1.2rem;">"Refinancing lewat GriyaPay berhasil hemat cicilan sampai 800rb per bulan! Proses cepat dan tidak ribet sama sekali."</p>
+          <div style="display:flex;align-items:center;gap:0.8rem;">
+            <div style="width:40px;height:40px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;">👤</div>
+            <div>
+              <p style="font-weight:600;color:var(--primary);font-size:0.9rem;">Andi Wijaya</p>
+              <p style="font-size:0.8rem;color:var(--text-light);">Klien Refinancing</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Jadilah Bagian dari Kisah Sukses Kami</h2>
+      <p>Bergabunglah bersama 1.200+ klien yang telah berhasil mendapatkan rumah impian dengan bantuan GriyaPay Finance.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-primary">Mulai Konsultasi</a>
+        <a href="services.html" class="btn btn-outline">Lihat Layanan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-icon">🏠</span>
+            <span>GriyaPay <span>Finance</span></span>
+          </a>
+          <p>Mitra terpercaya dalam mewujudkan impian memiliki hunian idaman melalui layanan konsultasi KPR profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="services.html">Konsultasi KPR</a></li>
+            <li><a href="services.html">Pengurusan Dokumen</a></li>
+            <li><a href="services.html">Survei Properti</a></li>
+            <li><a href="services.html">Refinancing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">📍 Jakarta Selatan</a></li>
+            <li><a href="#">📞 (021) 5555-1234</a></li>
+            <li><a href="#">✉️ info@griyapay.id</a></li>
+            <li><a href="#">⏰ Senin–Jumat, 09–17</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 GriyaPay Finance. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

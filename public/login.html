@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - GriyaPay Finance</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🏠</span>
+        <span>GriyaPay <span>Finance</span></span>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html" class="btn-nav-login active">Login</a></li>
+        <li><a href="register.html" class="btn-nav-register">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== AUTH SECTION ===== -->
+  <section class="auth-section">
+    <div class="container">
+      <div class="auth-card">
+
+        <div class="auth-logo">
+          <span class="logo-icon">🏠</span>
+          <h2>GriyaPay Finance</h2>
+          <p>Platform Konsultasi KPR Terpercaya</p>
+        </div>
+
+        <h3>Selamat Datang Kembali</h3>
+        <p>Masuk ke akun Anda untuk melanjutkan konsultasi KPR</p>
+
+        <form id="loginForm" onsubmit="submitLogin(event)">
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input
+              type="email"
+              id="loginEmail"
+              name="email"
+              placeholder="email@contoh.com"
+              required
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                placeholder="Masukkan password Anda"
+                required
+                autocomplete="current-password"
+              />
+              <span class="toggle-password" onclick="togglePassword('loginPassword', this)">👁️</span>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:flex-end;margin-bottom:1.2rem;">
+            <a href="#" style="font-size:0.85rem;color:var(--primary);">Lupa password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-secondary btn-full" id="btnLogin">
+            Masuk
+          </button>
+
+          <div class="alert alert-success" id="loginSuccess">
+            ✅ Login berhasil! Mengarahkan ke dashboard...
+          </div>
+          <div class="alert alert-error" id="loginError">
+            ❌ Email atau password salah. Silakan coba lagi.
+          </div>
+        </form>
+
+        <div class="divider"><span>atau</span></div>
+
+        <div class="auth-switch">
+          Belum punya akun? <a href="register.html">Daftar sekarang</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER MINIMAL ===== -->
+  <footer style="background:#0d2340;padding:1.5rem 0;text-align:center;">
+    <p style="color:rgba(255,255,255,0.4);font-size:0.82rem;">© 2024 GriyaPay Finance. All rights reserved.</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+    function togglePassword(id, el) {
+      const input = document.getElementById(id);
+      if (input.type === 'password') {
+        input.type = 'text';
+        el.textContent = '🙈';
+      } else {
+        input.type = 'password';
+        el.textContent = '👁️';
+      }
+    }
+  </script>
+</body>
+</html>

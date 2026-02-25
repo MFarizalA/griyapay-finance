@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - GriyaPay Finance</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🏠</span>
+        <span>GriyaPay <span>Finance</span></span>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html" class="btn-nav-login">Login</a></li>
+        <li><a href="register.html" class="btn-nav-register active">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== AUTH SECTION ===== -->
+  <section class="auth-section">
+    <div class="container">
+      <div class="auth-card" style="max-width:520px;">
+
+        <div class="auth-logo">
+          <span class="logo-icon">🏠</span>
+          <h2>GriyaPay Finance</h2>
+          <p>Daftar gratis dan mulai konsultasi KPR Anda</p>
+        </div>
+
+        <h3>Buat Akun Baru</h3>
+        <p>Isi formulir di bawah untuk membuat akun GriyaPay Finance</p>
+
+        <form id="registerForm" onsubmit="submitRegister(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regNamaDepan">Nama Depan *</label>
+              <input
+                type="text"
+                id="regNamaDepan"
+                name="nama_depan"
+                placeholder="John"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="regNamaBelakang">Nama Belakang *</label>
+              <input
+                type="text"
+                id="regNamaBelakang"
+                name="nama_belakang"
+                placeholder="Doe"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email *</label>
+            <input
+              type="email"
+              id="regEmail"
+              name="email"
+              placeholder="john.doe@email.com"
+              required
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="regTelepon">Nomor Telepon *</label>
+            <input
+              type="tel"
+              id="regTelepon"
+              name="telepon"
+              placeholder="08xx-xxxx-xxxx"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="regPassword">Password *</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="regPassword"
+                name="password"
+                placeholder="Minimal 8 karakter"
+                required
+                minlength="8"
+                autocomplete="new-password"
+              />
+              <span class="toggle-password" onclick="togglePassword('regPassword', this)">👁️</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regConfirmPassword">Konfirmasi Password *</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="regConfirmPassword"
+                name="confirm_password"
+                placeholder="Ulangi password Anda"
+                required
+                autocomplete="new-password"
+              />
+              <span class="toggle-password" onclick="togglePassword('regConfirmPassword', this)">👁️</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom:1.2rem;display:flex;align-items:flex-start;gap:0.6rem;">
+            <input type="checkbox" id="regAgree" required style="width:auto;margin-top:3px;flex-shrink:0;" />
+            <label for="regAgree" style="font-size:0.85rem;color:var(--text-light);font-weight:normal;cursor:pointer;">
+              Saya menyetujui <a href="#" style="color:var(--primary);">Syarat & Ketentuan</a> serta <a href="#" style="color:var(--primary);">Kebijakan Privasi</a> GriyaPay Finance.
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-secondary btn-full" id="btnRegister">
+            Daftar Sekarang
+          </button>
+
+          <div class="alert alert-success" id="registerSuccess">
+            ✅ Pendaftaran berhasil! Silakan login dengan akun Anda.
+          </div>
+          <div class="alert alert-error" id="registerError">
+            ❌ Pendaftaran gagal. Email mungkin sudah terdaftar atau terjadi kesalahan.
+          </div>
+        </form>
+
+        <div class="divider"><span>atau</span></div>
+
+        <div class="auth-switch">
+          Sudah punya akun? <a href="login.html">Masuk di sini</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER MINIMAL ===== -->
+  <footer style="background:#0d2340;padding:1.5rem 0;text-align:center;">
+    <p style="color:rgba(255,255,255,0.4);font-size:0.82rem;">© 2024 GriyaPay Finance. All rights reserved.</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+    function togglePassword(id, el) {
+      const input = document.getElementById(id);
+      if (input.type === 'password') {
+        input.type = 'text';
+        el.textContent = '🙈';
+      } else {
+        input.type = 'password';
+        el.textContent = '👁️';
+      }
+    }
+  </script>
+</body>
+</html>

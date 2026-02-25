@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - GriyaPay Finance</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🏠</span>
+        <span>GriyaPay <span>Finance</span></span>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+        <li><a href="login.html" class="btn-nav-login">Login</a></li>
+        <li><a href="register.html" class="btn-nav-register">Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Hubungi Kami</h1>
+      <p>Kami siap membantu menjawab pertanyaan dan kebutuhan KPR Anda</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>›</span>
+        <span>Contact Us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT MAIN ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-wrapper">
+
+        <!-- Info Kontak -->
+        <div>
+          <h3 class="mb-1">Informasi Kontak</h3>
+          <p style="color:var(--text-light);font-size:0.95rem;margin-bottom:2rem;">Jangan ragu untuk menghubungi kami melalui berbagai saluran di bawah ini. Tim kami siap melayani Anda.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>Alamat Kantor</h4>
+              <p>Jl. Sudirman No. 45, Lantai 12<br>Jakarta Selatan, DKI Jakarta 12190</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-item-text">
+              <h4>Telepon</h4>
+              <p>(021) 5555-1234<br>0812-3456-7890 (WhatsApp)</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-item-text">
+              <h4>Email</h4>
+              <p>info@griyapay.id<br>konsultasi@griyapay.id</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div class="contact-item-text">
+              <h4>Jam Operasional</h4>
+              <p>Senin – Jumat: 09.00 – 17.00 WIB<br>Sabtu: 09.00 – 13.00 WIB</p>
+            </div>
+          </div>
+
+          <div style="margin-top:2rem;padding:1.5rem;background:var(--light-bg);border-radius:var(--radius);">
+            <h4 style="color:var(--primary);margin-bottom:0.8rem;">💬 Konsultasi Gratis</h4>
+            <p style="color:var(--text-light);font-size:0.88rem;">Konsultasi pertama Anda bersama tim ahli kami sepenuhnya gratis tanpa kewajiban apapun. Hubungi kami sekarang!</p>
+          </div>
+        </div>
+
+        <!-- Form Kontak -->
+        <div class="contact-form-box">
+          <h3>Kirim Pesan</h3>
+          <form id="contactForm" onsubmit="submitContact(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactNama">Nama Lengkap *</label>
+                <input type="text" id="contactNama" name="nama" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email *</label>
+                <input type="email" id="contactEmail" name="email" placeholder="john@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactTelepon">Nomor Telepon</label>
+              <input type="tel" id="contactTelepon" name="telepon" placeholder="08xx-xxxx-xxxx" />
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subjek *</label>
+              <select id="contactSubject" name="subject" required>
+                <option value="" disabled selected>Pilih topik pesan</option>
+                <option value="Konsultasi KPR">Konsultasi KPR</option>
+                <option value="Pengurusan Dokumen">Pengurusan Dokumen</option>
+                <option value="Refinancing">Refinancing</option>
+                <option value="Survei Properti">Survei Properti</option>
+                <option value="Pertanyaan Umum">Pertanyaan Umum</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactPesan">Pesan *</label>
+              <textarea id="contactPesan" name="pesan" placeholder="Tuliskan pertanyaan atau kebutuhan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-secondary btn-full" id="btnContact">
+              Kirim Pesan
+            </button>
+            <div class="alert alert-success" id="contactSuccess">
+              ✅ Pesan berhasil dikirim! Tim kami akan menghubungi Anda dalam 1x24 jam.
+            </div>
+            <div class="alert alert-error" id="contactError">
+              ❌ Gagal mengirim pesan. Silakan coba lagi atau hubungi kami langsung.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP PLACEHOLDER ===== -->
+  <section style="background:var(--light-bg);padding:4rem 0;">
+    <div class="container">
+      <div style="background:linear-gradient(135deg,var(--primary-dark),var(--primary));border-radius:var(--radius);height:280px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;color:white;">
+        <div style="font-size:3rem;">🗺️</div>
+        <h3>Lokasi Kantor Kami</h3>
+        <p style="color:rgba(255,255,255,0.75);font-size:0.9rem;">Jl. Sudirman No. 45, Lantai 12, Jakarta Selatan</p>
+        <a href="#" class="btn btn-primary" style="margin-top:0.5rem;">Buka di Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-icon">🏠</span>
+            <span>GriyaPay <span>Finance</span></span>
+          </a>
+          <p>Mitra terpercaya dalam mewujudkan impian memiliki hunian idaman melalui layanan konsultasi KPR profesional.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="services.html">Konsultasi KPR</a></li>
+            <li><a href="services.html">Pengurusan Dokumen</a></li>
+            <li><a href="services.html">Survei Properti</a></li>
+            <li><a href="services.html">Refinancing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">📍 Jakarta Selatan</a></li>
+            <li><a href="#">📞 (021) 5555-1234</a></li>
+            <li><a href="#">✉️ info@griyapay.id</a></li>
+            <li><a href="#">⏰ Senin–Jumat, 09–17</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 GriyaPay Finance. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
